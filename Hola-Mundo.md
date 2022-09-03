@@ -1,7 +1,7 @@
 <!DOCTYPEhtml>
 <html>
   <head>
-    <title>Hola Mundo</title>
+    <h1>Hola Mundo</h1>
   </head>
   <body bgcolor="pink" text="white">
     <p>Esta es mi Pagina Web</p>
