@@ -37,8 +37,8 @@ li a:hover {
 </head>
 <body>
 
-<h2>Navigation Menu</h2>
-<p>In this example, we use CSS to style the list horizontally, to create a navigation menu:</p>
+<h2>Menú de Actividades</h2>
+<p>Aquí se encontrara el área para búsqueda rápida de las actividades realizadas:</p>
 
 <ul>
   <li><a href="#home">Home</a></li>
