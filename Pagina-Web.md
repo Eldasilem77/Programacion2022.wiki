@@ -7,7 +7,8 @@
     <p>Esta es mi Pagina Web</p>
     <p>Bienvenidos :)</p>
     <img src="GRACIAS POR SU ATENCIÓN ANIME.png">
-
+</body>
+</html>
 <style>
 ul {
   list-style-type: none;
