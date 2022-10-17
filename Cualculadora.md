@@ -11,9 +11,10 @@
 <form action="#" name="calculadora" id="calculadora">
 <p id="textoPantalla">0</p>
 <p>
-<input type="button" class="largo" value="Retr" onclick="retro()"   />
+<input type="button" class="largo" value="ON" onclick="encendido()"   />
 <input type="button" class="largo" value="CE" onclick="borradoParcial()"  />
 <input type="button" class="largo" value="C" onclick="borradoTotal()"  />
+<input type="button" class="largo" value="OF" onclick="apagado()"   />
 </p>
 <p>
 <input type="button" value="7" onclick="numero(7)" />
@@ -26,7 +27,6 @@
 <input type="button" value="5" onclick="numero('5')" />
 <input type="button" value="6" onclick="numero('6')" />
 <input type="button" value="*" onclick="operar('*')" />
-<input type="button" value="%" onclick="porcent()" />
 </p>
 <p>
 <input type="button" value="1" onclick="numero('1')" />
@@ -35,8 +35,8 @@
 <input type="button" value="-" onclick="operar('-')" />
 </p>
 <p>
-<input type="button" value="0" onclick="numero('0')" />
 <input type="button" value="." onclick="numero('.')" />
+<input type="button" value="0" onclick="numero('0')" />
 <input type="button" value="+" onclick="operar('+')" />
 <input type="button" value="=" onclick="igualar()" />
 </p>
