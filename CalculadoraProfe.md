@@ -41,7 +41,7 @@
 </body>
 <script>
     function escribenumero(numero) {
-        varnumero = numero.value;
+        varnumero =  document.getElementById("txtresultado").value+numero.value;
         document.getElementById("txtresultado").value = varnumero;
         //alert(numero.value);
     }
