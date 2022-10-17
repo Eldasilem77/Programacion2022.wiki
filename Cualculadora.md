@@ -1,5 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE>
 <html>
 <head>
 <title>Calculadora</title> 
@@ -10,37 +9,46 @@
 <div class="calculadora"
 <form action="#" name="calculadora" id="calculadora">
 <p id="textoPantalla">0</p>
-<p>
-<input type="button" class="largo" value="ON" onclick="encendido()"   />
-<input type="button" class="largo" value="CE" onclick="borradoParcial()"  />
-<input type="button" class="largo" value="C" onclick="borradoTotal()"  />
-<input type="button" class="largo" value="OF" onclick="apagado()"   />
-</p>
-<p>
-<input type="button" value="7" onclick="numero(7)" />
-<input type="button" value="8" onclick="numero('8')" />
-<input type="button" value="9" onclick="numero('9')" />
-<input type="button" value="/" onclick="operar('/')"  />
-</p>
-<p>
-<input type="button" value="4" onclick="numero('4')" />
-<input type="button" value="5" onclick="numero('5')" />
-<input type="button" value="6" onclick="numero('6')" />
-<input type="button" value="*" onclick="operar('*')" />
-</p>
-<p>
-<input type="button" value="1" onclick="numero('1')" />
-<input type="button" value="2" onclick="numero('2')" />
-<input type="button" value="3" onclick="numero('3')" />
-<input type="button" value="-" onclick="operar('-')" />
-</p>
-<p>
-<input type="button" value="." onclick="numero('.')" />
-<input type="button" value="0" onclick="numero('0')" />
-<input type="button" value="+" onclick="operar('+')" />
-<input type="button" value="=" onclick="igualar()" />
-</p>
+<tr>
+<td><input type="button" class="largo" value="ON" onclick="encendido()"   /></td>
+<td><input type="button" class="largo" value="CE" onclick="borradoParcial()"  /></td>
+<td><input type="button" class="largo" value="C" onclick="borradoTotal()"  /></td>
+<td><input type="button" class="largo" value="OF" onclick="apagado()"   /></td>
+</tr>
+<tr>
+<td><input type="button" value="7" onclick="numero(7)" /></td>
+<td><input type="button" value="8" onclick="numero('8')" /></td>
+<td><input type="button" value="9" onclick="numero('9')" /></td>
+<td><input type="button" value="/" onclick="operar('/')"  /></td>
+</tr>
+<tr>
+<td><input type="button" value="4" onclick="numero('4')" /></td>
+<td><input type="button" value="5" onclick="numero('5')" /></td>
+<td><input type="button" value="6" onclick="numero('6')" /></td>
+<td><input type="button" value="*" onclick="operar('*')" /></td>
+</tr>
+<tr>
+<td><input type="button" value="1" onclick="numero('1')" /></td>
+<td><input type="button" value="2" onclick="numero('2')" /></td>
+<td><input type="button" value="3" onclick="numero('3')" /></td>
+<td><input type="button" value="-" onclick="operar('-')" /></td>
+</tr>
+<tr>
+<td><input type="button" value="." onclick="numero('.')" /></td>
+<td><input type="button" value="0" onclick="numero('0')" /></td>
+<td><input type="button" value="+" onclick="operar('+')" /></td>
+<td><input type="button" value="=" onclick="igualar()" /></td>
+<td><input type="button" onclick="escribenumero(this)" value
+</tr>
 </form>
 </div>
 </body>
+<script>
+function escribenumero(numer) {
+varnumero = numro.value;
+document.getElementById("txtresultado").value = varnumero;
+//alert(numero.value);
+}
+</script>
+
 </html>
